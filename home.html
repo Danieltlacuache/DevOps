@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea_3</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            padding-right: 35px;
+            outline: none;
+            flex-grow: 1;
+            border: 1px solid lightgray;
+        }
+
+        button {
+            background-color: orange;
+            width: 40px;
+            height: 40px;
+            border: 0;
+            border-radius: 0 5px 5px 0;
+            color: black;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button:hover {
+            background-color: gray;
+        }
+
+        select.opcs {
+            padding: 10px;
+            border-radius: 5px 0 0 5px;
+            border: 1px solid lightgray;
+            outline: none;
+            cursor: pointer;
+            background-color: darkgray;
+        }
+
+        #div_padre {
+            width: 100%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .div_hijo {
+            background-color: white;
+            border: 1px solid lightgray;
+            border-radius: 5px;
+            padding: 15px;
+            text-align:justify;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .div_hijo:hover {
+            transform: scale(1.05);
+        }
+
+        .div_hijo img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .div_hijo p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #333;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .rating {
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: black; 
+            margin-bottom: 5px;
+            text-align:center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <select name="select" class="opcs">
+            <option value="opc1">Todas las categorías</option>
+            <option value="opc2">Opción 2</option>
+            <option value="opc3">Opción 3</option>
+            <option value="opc4">Opción 4</option>
+        </select>
+        <input type="text" placeholder="Buscar..."> 
+        <button>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </div>
+
+    <div id="div_padre">
+        <div class="div_hijo">
+            <img src="https://th.bing.com/th/id/OIP.EwKjStQ27KLxNGcoQfK1rgHaHD?rs=1&pid=ImgDetMain" width="250" height="250">
+            <p>Lego - ¡Desata tu creatividad con este set de construcción de Lego! Ideal para todas las edades, este set permite crear estructuras y figuras ilimitadas.</p>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-alt"></i>
+            </div>
+            <div class="price">$29.99</div>
+            <div class="prime"></div>
+            <p>Entrega Gratis <b>mañana, 30 de Agosto</b></p>
+        </div>
+        <div class="div_hijo">
+            <img src="https://th.bing.com/th/id/OIP.HAl4gImx4AyrC1SiRdJqUAHaHa?rs=1&pid=ImgDetMain" width="250" height="250">
+            <p>Audífonos Bluetooth - Experimenta la mejor calidad de sonido sin cables. Estos audífonos ofrecen una experiencia de audio envolvente y comodidad durante todo el día.</p>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="price">$79.99</div>
+            <p>Entrega Gratis <b>mañana, 30 de Agosto</b></p>
+        </div>
+        <div class="div_hijo">
+            <img src="https://th.bing.com/th/id/R.09ba6ba47f6367040c8fd665d325126b?rik=Hepo5iu7CWuPfg&pid=ImgRaw&r=0" width="250" height="250">
+            <p>Smartwatch - Mantente conectado y en forma con este moderno reloj inteligente, que incluye monitorización de actividad, notificaciones y más.</p>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-alt"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+            <div class="price">$199.99</div>
+            <p>Entrega Gratis <b>mañana, 30 de Agosto</b></p>
+        </div>
+        <div class="div_hijo">
+            <img src="https://th.bing.com/th/id/OIP.A2Hca78xJLcF7tPCG6LutgAAAA?rs=1&pid=ImgDetMain" width="250" height="250">
+            <p>Cámara Fotográfica - Captura tus momentos más especiales con esta cámara de alta resolución, perfecta para fotógrafos principiantes y avanzados.</p>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+            <div class="price">$299.99</div>
+            <p>Entrega Gratis <b>mañana, 30 de Agosto</b></p>
+        </div>
+        <div class="div_hijo">
+            <img src="https://i5.walmartimages.com/asr/b13f9f84-ea13-4a78-83a2-6aeecbe0cece_1.8a3c130db189b6b2c116a59f60d82c55.jpeg" width="250" height="250">
+            <p>Tablet - Disfruta de tus aplicaciones y multimedia favoritas en esta tablet con pantalla HD y un potente procesador para un rendimiento fluido.</p>
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+
+                <div class="price">$299.99</div>
+            <p>Entrega Gratis <b>mañana, 30 de Agosto</b></p>

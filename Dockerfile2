@@ -1,0 +1,20 @@
+# User the node image
+FROM node:18-alpine
+
+#  Set the work directory
+WORKDIR /app
+
+# copy package.json and package-lock.json
+COPY package.json /app
+
+#  Install dependencies
+RUN npm install
+
+# Copy the source code of your application ( server.js) 
+COPY . /app
+
+# expose the 3000 por internally ( docker infrastructure )
+EXPOSE 3000
+
+# Comman to start the application once we run the container using docker commands
+CMD ["node", "server.js"]

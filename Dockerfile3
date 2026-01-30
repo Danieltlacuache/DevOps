@@ -1,0 +1,9 @@
+# Usamos la imagen oficial de Apache (httpd) versión ligera (alpine)
+FROM httpd:2.4-alpine
+
+# Copiamos tu archivo local home.html al directorio del servidor
+# Lo renombramos a index.html para que Apache lo reconozca como página principal
+COPY ./home.html /usr/local/apache2/htdocs/index.html
+
+# Exponemos el puerto 80
+EXPOSE 80
